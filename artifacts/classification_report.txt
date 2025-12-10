@@ -1,0 +1,7 @@
+precision	recall	f1-score	support	class
+1.0000	1.0000	1.0000	196	DOWN
+1.0000	1.0000	1.0000	100	LEFT
+1.0000	1.0000	1.0000	100	RIGHT
+1.0000	1.0000	1.0000	207	UP
+
+Overall accuracy: 1.0000 (macro precision=1.0000, macro recall=1.0000, macro f1=1.0000)

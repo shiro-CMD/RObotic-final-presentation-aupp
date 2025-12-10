@@ -1,0 +1,43 @@
+# Hong Project
+
+## Environment Setup
+
+### Quick Start
+
+1. Run the setup script to create and configure the virtual environment:
+   ```bash
+   chmod +x setup_env.sh
+   ./setup_env.sh
+   ```
+
+2. Activate the virtual environment:
+   ```bash
+   source venv/bin/activate
+   ```
+
+3. Install additional dependencies (if needed):
+   ```bash
+   pip install <package-name>
+   pip freeze > requirements.txt  # Save new dependencies
+   ```
+
+4. Deactivate when done:
+   ```bash
+   deactivate
+   ```
+
+### Manual Setup
+
+If you prefer to set up manually:
+
+```bash
+# Create virtual environment
+python3 -m venv venv
+
+# Activate it
+source venv/bin/activate
+
+# Install dependencies
+pip install -r requirements.txt
+```
+
